@@ -15,6 +15,8 @@ interface TokenMetadataDTO {
 
 @injectable()
 export class TokensController {
+
+  
   @inject('Logger') logger: Logger;
   @inject(AssetRepository) private assetRepository: AssetRepository;
   @inject(TokenSerializer) private tokenSerializer: TokenSerializer;
