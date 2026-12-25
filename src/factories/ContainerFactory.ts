@@ -2,6 +2,9 @@ import { Redis } from 'ioredis';
 import { Container } from 'inversify';
 import StatsdClient from 'statsd-client';
 
+
+
+
 import { Logger } from '../types/ILogger';
 import Settings from '../types/Settings';
 import settings from '../config/settings';
